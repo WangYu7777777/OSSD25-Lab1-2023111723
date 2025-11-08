@@ -1,4 +1,2 @@
-// 我的第一个程序
-print('Hello World')
-print('Hello Git')
-# B1分支的修改
+print("这是合并后的内容：B1和C4的修改")
+
