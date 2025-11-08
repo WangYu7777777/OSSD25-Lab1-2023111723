@@ -1,3 +1,2 @@
-// 我的第一个程序
+# 版本1.0
 print('Hello World')
-print('Hello Git')
